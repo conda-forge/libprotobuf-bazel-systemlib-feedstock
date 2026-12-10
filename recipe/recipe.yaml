@@ -1,5 +1,5 @@
 context:
-  version: "35.1"
+  version: "36.2"
   major: 7
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/protocolbuffers/protobuf/releases/download/v${{ version }}/protobuf-${{ version }}.tar.gz
-  sha256: f0b6838e7522a8da96126d487068c959bc624926368f3024ac8fd03abd0a1ac4
+  sha256: 3d9642a662d10e68ebae5e53f14dcce5105684212d5078f8e0d47d1ab3ae6b64
 
 build:
   number: 0
@@ -24,6 +24,7 @@ tests:
   - package_contents:
       files:
         - share/bazel/systemlibs/protobuf/BUILD
+        - share/bazel/systemlibs/protobuf/protobuf_version.bzl
   - script: tests/run_test.sh
     files:
       recipe:
