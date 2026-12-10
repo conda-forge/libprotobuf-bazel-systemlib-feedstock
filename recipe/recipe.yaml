@@ -24,6 +24,7 @@ tests:
   - package_contents:
       files:
         - share/bazel/systemlibs/protobuf/BUILD
+        - share/bazel/systemlibs/protobuf/protobuf_version.bzl
   - script: tests/run_test.sh
     files:
       recipe:
