@@ -1,5 +1,5 @@
 context:
-  version: "37.0"
+  version: "37.1"
   major: 7
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/protocolbuffers/protobuf/releases/download/v${{ version }}/protobuf-${{ version }}.tar.gz
-  sha256: d754516f16e6b7ebe8a7bb7584e58660732cfff9e26a06d559153d72ed52467d
+  sha256: 860ce50b453364b758cec7edd13d9adbb999e00eca5a535bc5bbe5c0d2e7cb61
 
 build:
   number: 0
